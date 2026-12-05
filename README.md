@@ -2,7 +2,7 @@
 
 # ⚙️ ClockGears Engine
 
-**Motor de videojuegos 2D para RPG y ARPG por rejillas — Gratuito, nativo en C++ y sin regalías.**
+**Motor de videojuegos 2D — Gratuito, nativo en C++ y sin regalías.**
 
 [![Última versión](https://img.shields.io/github/v/release/krisztsa/ClockGears-Engine?include_prereleases&label=Versión&color=d97706)](https://github.com/krisztsa/ClockGears-Engine/releases)
 [![Descargas](https://img.shields.io/github/downloads/krisztsa/ClockGears-Engine/total?label=Descargas&color=b45309)](https://github.com/krisztsa/ClockGears-Engine/releases)
