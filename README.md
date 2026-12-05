@@ -9,7 +9,7 @@
 [![Precio](https://img.shields.io/badge/Precio-100%25%20Gratuito-16a34a)](https://github.com/krisztsa/ClockGears-Engine/releases)
 [![Base](https://img.shields.io/badge/Base-C%2B%2B%20%2F%20Godot%20Fork-478cbf)](https://godotengine.org)
 [![Meta 1.0](https://img.shields.io/badge/Meta%201.0-v1.0--2D--Master%20(Arco%202)-ea580c)](#-la-meta-v10-2d-master)
-[![Progreso](https://img.shields.io/badge/Progreso-Fase%2010%20%2F%2050-c2410c)](#-hoja-de-ruta)
+[![Progreso](https://img.shields.io/badge/Progreso-Fase%2011%20%2F%2050-c2410c)](#-hoja-de-ruta)
 [![YouTube](https://img.shields.io/badge/YouTube-@KrisZtS-dc2626?logo=youtube&logoColor=white)](https://www.youtube.com/@KrisZtS)
 
 <br>
