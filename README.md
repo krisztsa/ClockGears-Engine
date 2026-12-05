@@ -25,11 +25,66 @@
 
 ## 📖 ¿Qué es ClockGears Engine?
 
-**ClockGears Engine** es un motor de videojuegos 2D especializado en RPG y Action RPG por rejillas con vista cenital (*top-down*). Está construido en **C++** modificando directamente el código fuente de Godot Engine, combinando la inmediatez de un editor visual clásico con el rendimiento nativo de un motor moderno.
+**ClockGears Engine** es un motor de videojuegos **2D multi-género** construido en **C++** modificando directamente el código fuente de Godot Engine. Combina la inmediatez de un editor visual moderno con el rendimiento nativo de un motor profesional, pensado para que puedas diseñar, probar y publicar un videojuego completo **sin programar sistemas desde cero y sin pagar licencias ni regalías**.
 
-Su objetivo es que puedas diseñar y terminar un videojuego completo sin programar sistemas desde cero y sin pagar: mapas, eventos, combates por turnos y en tiempo real, base de datos, animaciones, menús y pruebas instantáneas vienen integrados de serie en un único programa.
+Aunque nació con bases sólidas para RPG y Action RPG, **ClockGears Engine ya no es solo un motor para RPG**: está evolucionando hacia el **motor 2D definitivo** (antes de dar el salto al 2.5D/3D en versiones futuras), capaz de abarcar desde aventuras cenitales, *roguelikes*, juegos de gestión/granja y recolección por clic, hasta plataformas, *metroidvanias*, cacería de jefes complejos o combates con esquive —tanto en pixel art estricto como con gráficos 2D en alta definición— todo integrado en un único programa para **Windows y Android**.
 
-* **Estado actual (`Alpha 0.0.4`):** Ya permite crear RPG y ARPG sencillos de principio a fin (mapas, eventos, personajes, combates, pruebas rápidas con `F5` y exportación). Al ser una versión Alpha, conviene guardar copias de seguridad de tus proyectos.
+- **Estado actual (`Beta 0.5.1`):** Ya es completamente funcional para crear, probar (`F5`) y exportar juegos de principio a fin en Windows (`.exe`) y Android (`.apk`) con su formato nativo (`.cge` / `.cgs`) y su propio editor móvil (`CGE Android`).
+
+---
+
+## 🚧 En Estado de Implementación: Fase 12 (`Beta 0.6.0`)
+
+Actualmente estamos trabajando activamente en la **`Beta 0.6.0` (Fase 12 completa)**, la actualización más ambiciosa del motor hasta la fecha. Su objetivo es romper el límite clásico de los editores por cuadrícula y sentar las bases del motor 2D definitivo **100 % sin código**.
+
+> **Nota:** Todo lo listado a continuación se encuentra en desarrollo y pruebas activas; la interfaz y los sistemas pueden evolucionar antes del lanzamiento final de la `0.6.0`.
+
+---
+
+### ⚙️ 1. Sistema de Mecanismos (`.cge_mec`)
+Un editor dedicado dentro del motor para crear entidades complejas, multi-tile y reutilizables (como calderas, trampas, cofres animados, estructuras interactivas o jefes) sin escribir una sola línea de código:
+* **Composición por Piezas y Catálogo Completo de Nodos:** Ventana modal con buscador instantáneo y categorías (*Visuales y Arte*, *Físicas y Colisiones*, *Iluminación y Efectos*, *Interfaz en el Mundo*, *Audio y Tiempo*, *Cámara y Utilidades*) con anidación padre/hijo (`Sprite Animado`, `Partículas 2D`, `Cuerpo de Personaje/Estático/Rígido`, `Colisiones`, `Área de Detección`, `RayCast 2D`, `Luz Puntual/Direccional`, `Oclusor de Luz`, `Barra de Progreso`, `Texto / Prompt`, `Zona Clicable`, `Audio 2D`, `Cronómetro`, `Cámara 2D`, etc.).
+* **Apartado de Animaciones Integrado:** Creación y gestión de clips (`Loop`, `Auto-reproducir`, `FPS`), reproductor en vivo, editor de tiras de fotogramas para hojas de sprites y pistas de *keyframes* de propiedades (`Posición`, `Escala`, `Rotación`, `Opacidad / Color`, `Energía de Luz`).
+* **Lógica Visual Híbrida (Sin Código):**
+  * **Estados:** Divide el comportamiento en fases limpias (ej. `Encendida`, `Apagada`, `Victoria`) para evitar cadenas interminables de condicionales.
+  * **Disparadores:** Organiza la lógica por momentos claros (`Al crear`, `Cada frame`, `Al interactuar`, `Área: Jugador entró/salió`, `Al sonar cronómetro`).
+  * **Hoja de 2 Columnas (`SI` | `HACER`):** Reglas directas con modificadores `Invertir (!)` y `Una sola vez (1x)`, además de soporte para variables propias y expresiones simples (`delta`).
+* **Fábrica de Eventos:** Nueva pestaña **`Mecanismos`** con vista previa real del mecanismo completo y acceso a sus **Variables Propias editables** para personalizar cada instancia sin duplicar el archivo `.cge_mec`.
+
+---
+
+### 🧩 2. Sección `Nodos`: El Mapa como Escena Viva
+Un panel lateral acoplable a la derecha del lienzo para trabajar con la escena del mapa de forma directa, mucho más allá de los eventos tradicionales:
+* **Biblioteca *Drag & Drop*:** Arrastra y suelta tus archivos `.cge_mec` directamente sobre el mapa con ajuste a cuadrícula (`Snap`) o colocación libre por píxel.
+* **Nodos Individuales sin Crear Eventos:** Coloca piezas sueltas directamente en el mapa sin armar un evento ni un mecanismo completo:
+  * **Iluminación y Atmósfera:** Puntos de luz 2D, luces direccionales, oclusores de sombra y partículas ambientales.
+  * **HUD y Pantalla:** Cronómetros visibles en pantalla, contadores, barras de progreso HUD y zonas clicables.
+  * **Audio y Utilidades:** Fuentes de audio posicional 2D, zonas de ambiente, colisiones libres, límites de cámara y marcadores (*Marker2D*).
+* **Jerarquía e Inspector en Vivo:** Árbol padre/hijo con controles de visibilidad (ojo), bloqueo (candado), buscador y conexión directa con eventos y mecanismos.
+
+---
+
+### 🖱️ 3. Eventos Avanzados e Interacción Directa
+* **Activación por Clic, Toque y Puntero:** Interactúa con elementos del mundo haciendo clic o tocando directamente en pantalla (ideal para recolección, minería, botones en el escenario y apuntado con cursor).
+* **Control de Flujo Profesional:** Ramas anidadas, bucles, etiquetas, saltos, comentarios, copiar/pegar/buscar comandos, seguidores del grupo y control avanzado de cámara y scroll.
+
+---
+
+### 🗺️ 4. Mapas y Físicas Multi-Género (2D)
+* **Más allá de la vista cenital:** Soporte nativo para crear tanto aventuras cenitales (*top-down*) como **juegos de vista lateral, plataformas y exploración interconectada (*metroidvania*)**, con gravedad, salto, doble salto, salto en pared, *coyote time* y transiciones entre salas.
+* **Herramientas de Mapeo:** Autotiles A1–A4 completos, regiones, capas avanzadas de tiles/eventos, duplicado y exportación de mapas.
+
+---
+
+### 🖥️ 5. Espacio de Trabajo Modular y Modo Zen
+* **Paneles Móviles y Personalizables:** Mueve, redimensiona, oculta o desacopla en ventanas flotantes la `Paleta de Tiles`, el `Árbol de Mapas`, el `Panel de Nodos` y el `Inspector`, con perfiles guardables (*Clásico*, *Escena / Nodos*, *Personalizado*).
+* **Modo Zen:** Oculta con un clic o atajo toda la interfaz secundaria y deja el lienzo ocupando prácticamente el 100 % de la pantalla junto a una barra compacta de herramientas de pintura y capas para mapear sin distracciones.
+
+---
+
+### 🔄 6. Auto-Actualizador (GitHub) y Panel de Novedades
+* **Botón `Actualizar`:** Comprueba automáticamente nuevas versiones y betas en **GitHub**, descarga el paquete con barra de progreso y aplica la actualización conservando intactos tus proyectos y configuraciones.
+* **Panel de Novedades:** Centro de información dentro del propio motor (visible en el Administrador de Proyectos y en `Ayuda > Novedades`) con las notas de la beta actual, adelantos y avisos importantes.
 
 ---
 
