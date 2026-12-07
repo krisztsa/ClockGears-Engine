@@ -9,7 +9,7 @@
 [![Precio](https://img.shields.io/badge/Precio-100%25%20Gratuito-16a34a)](https://github.com/krisztsa/ClockGears-Engine/releases)
 [![Base](https://img.shields.io/badge/Base-C%2B%2B%20%2F%20Godot%20Fork-478cbf)](https://godotengine.org)
 [![Meta 1.0](https://img.shields.io/badge/Meta%201.0-v1.0--2D--Master%20(Arco%202)-ea580c)](#-la-meta-v10-2d-master)
-[![Progreso](https://img.shields.io/badge/Progreso-Fase%2011%20%2F%2050-c2410c)](#-hoja-de-ruta)
+[![Progreso](https://img.shields.io/badge/Progreso-Fase%2012%20%2F%2050-c2410c)](#-hoja-de-ruta)
 [![YouTube](https://img.shields.io/badge/YouTube-@KrisZtS-dc2626?logo=youtube&logoColor=white)](https://www.youtube.com/@KrisZtS)
 
 <br>
@@ -29,62 +29,41 @@
 
 Aunque nació con bases sólidas para RPG y Action RPG, **ClockGears Engine ya no es solo un motor para RPG**: está evolucionando hacia el **motor 2D definitivo** (antes de dar el salto al 2.5D/3D en versiones futuras), capaz de abarcar desde aventuras cenitales, *roguelikes*, juegos de gestión/granja y recolección por clic, hasta plataformas, *metroidvanias*, cacería de jefes complejos o combates con esquive —tanto en pixel art estricto como con gráficos 2D en alta definición— todo integrado en un único programa para **Windows y Android**.
 
-- **Estado actual (`Beta 0.5.1`):** Ya es completamente funcional para crear, probar (`F5`) y exportar juegos de principio a fin en Windows (`.exe`) y Android (`.apk`) con su formato nativo (`.cge` / `.cgs`) y su propio editor móvil (`CGE Android`).
+- **Estado actual (`Beta 0.6.0` — Fase 12 Completa):** Completamente funcional para crear, probar (`F5`) y exportar juegos de principio a fin en Windows (`.exe`) y Android (`.apk`) con su formato nativo (`.cge` / `.cgs`), editor de mecanismos (`.cge_mec`), eventos avanzados, físicas 2D multi-género y su propio editor móvil (`CGE Android`).
 
 ---
 
-## 🚧 En Estado de Implementación: Fase 12 (`Beta 0.6.0`)
+## ✅ Ya Disponible en `Beta 0.6.0` (Fase 12 Completa)
 
-Actualmente estamos trabajando activamente en la **`Beta 0.6.0` (Fase 12 completa)**, la actualización más ambiciosa del motor hasta la fecha. Su objetivo es romper el límite clásico de los editores por cuadrícula y sentar las bases del motor 2D definitivo **100 % sin código**.
-
-> **Nota:** Todo lo listado a continuación se encuentra en desarrollo y pruebas activas; la interfaz y los sistemas pueden evolucionar antes del lanzamiento final de la `0.6.0`.
-
----
+La **`Beta 0.6.0`** rompe el límite clásico de los editores por cuadrícula y consolida las bases del motor 2D multi-género **100 % sin código**:
 
 ### ⚙️ 1. Sistema de Mecanismos (`.cge_mec`)
 Un editor dedicado dentro del motor para crear entidades complejas, multi-tile y reutilizables (como calderas, trampas, cofres animados, estructuras interactivas o jefes) sin escribir una sola línea de código:
-* **Composición por Piezas y Catálogo Completo de Nodos:** Ventana modal con buscador instantáneo y categorías (*Visuales y Arte*, *Físicas y Colisiones*, *Iluminación y Efectos*, *Interfaz en el Mundo*, *Audio y Tiempo*, *Cámara y Utilidades*) con anidación padre/hijo (`Sprite Animado`, `Partículas 2D`, `Cuerpo de Personaje/Estático/Rígido`, `Colisiones`, `Área de Detección`, `RayCast 2D`, `Luz Puntual/Direccional`, `Oclusor de Luz`, `Barra de Progreso`, `Texto / Prompt`, `Zona Clicable`, `Audio 2D`, `Cronómetro`, `Cámara 2D`, etc.).
-* **Apartado de Animaciones Integrado:** Creación y gestión de clips (`Loop`, `Auto-reproducir`, `FPS`), reproductor en vivo, editor de tiras de fotogramas para hojas de sprites y pistas de *keyframes* de propiedades (`Posición`, `Escala`, `Rotación`, `Opacidad / Color`, `Energía de Luz`).
-* **Lógica Visual Híbrida (Sin Código):**
-  * **Estados:** Divide el comportamiento en fases limpias (ej. `Encendida`, `Apagada`, `Victoria`) para evitar cadenas interminables de condicionales.
-  * **Disparadores:** Organiza la lógica por momentos claros (`Al crear`, `Cada frame`, `Al interactuar`, `Área: Jugador entró/salió`, `Al sonar cronómetro`).
-  * **Hoja de 2 Columnas (`SI` | `HACER`):** Reglas directas con modificadores `Invertir (!)` y `Una sola vez (1x)`, además de soporte para variables propias y expresiones simples (`delta`).
-* **Fábrica de Eventos:** Nueva pestaña **`Mecanismos`** con vista previa real del mecanismo completo y acceso a sus **Variables Propias editables** para personalizar cada instancia sin duplicar el archivo `.cge_mec`.
+- **Composición por Piezas y Catálogo de Nodos:** Ventana modal con buscador instantáneo y categorías (*Visuales y Arte*, *Físicas y Colisiones*, *Iluminación y Efectos*, *Interfaz en el Mundo*, *Audio y Tiempo*, *Cámara y Utilidades*) con anidación padre/hijo.
+- **Apartado de Animaciones Integrado:** Creación y gestión de clips (`Loop`, `Auto-reproducir`, `FPS`), reproductor en vivo, editor de tiras de fotogramas y pistas de *keyframes* de propiedades.
+- **Lógica Visual Híbrida (Sin Código):** Estados, disparadores claros (`Al crear`, `Cada frame`, `Al interactuar`, `Área`, `Cronómetro`) y hoja de 2 columnas (`SI` | `HACER`) con variables propias y modificadores `Invertir (!)` y `Una sola vez (1x)`.
+- **Integración en Eventos:** Pestaña **`Mecanismos`** con vista previa real y acceso a sus **Variables Propias editables** por instancia.
+
+### 🖱️ 2. Eventos Avanzados e Interacción Directa
+- **Activación por Clic, Toque y Puntero:** Disparadores `Al hacer clic / toque` y `Al mantener clic / toque`, control de rango por tiles, resaltado al pasar el puntero (`Hover`), coordenadas del cursor en tiempo real y comando `Mirar hacia el puntero`.
+- **Fábrica de Eventos Pro:** Ramas anidadas (`Si / Si no / Fin Si`), bucles (`Repetir / Romper Bucle`), etiquetas y saltos, comentarios, copiar/pegar bloques completos (`Ctrl+C` / `Ctrl+V`), búsqueda rápida en el catálogo y búsqueda interna (`Ctrl+F`).
+- **Eventos Animados y Posicionamiento Libre:** Spritesheets animados independientes por página, arrastre directo de eventos en el mapa, colocación píxel a píxel sin cuadrícula y operadores completos (`>=`, `==`, `!=`, `<=`, `>`, `<`) en condiciones de variable.
+- **Seguidores del Grupo y Cámara Avanzada:** Miembros del grupo siguiendo al líder con sus sprites y animaciones reales (`Cambiar Seguidores`, `Reunir Seguidores`), además de paneo suave (`Scroll`), zoom interpolado y bloqueo de cámara compatible con `Camera Shake`.
+
+### 🗺️ 3. Mapas y Físicas Multi-Género (2D)
+- **Cenital y Vista Lateral en un mismo proyecto:** Soporte nativo por mapa para aventuras *top-down* o **plataformas / *metroidvania*** con gravedad, salto variable, doble salto, salto en pared (*wall jump*), *coyote time*, *jump buffer* y transiciones fluidas entre salas.
+- **Herramientas de Mapeo y UI:** Autotiles **A1–A4** con cálculo automático de bordes y agua animada, regiones (`ID 0–255`), capas base y personalizadas unificadas con visibilidad, opacidad real al 100 % por defecto y bloqueo, además de **Exportación de Mapa a PNG**.
 
 ---
 
-### 🧩 2. Sección `Nodos`: El Mapa como Escena Viva
-Un panel lateral acoplable a la derecha del lienzo para trabajar con la escena del mapa de forma directa, mucho más allá de los eventos tradicionales:
-* **Biblioteca *Drag & Drop*:** Arrastra y suelta tus archivos `.cge_mec` directamente sobre el mapa con ajuste a cuadrícula (`Snap`) o colocación libre por píxel.
-* **Nodos Individuales sin Crear Eventos:** Coloca piezas sueltas directamente en el mapa sin armar un evento ni un mecanismo completo:
-  * **Iluminación y Atmósfera:** Puntos de luz 2D, luces direccionales, oclusores de sombra y partículas ambientales.
-  * **HUD y Pantalla:** Cronómetros visibles en pantalla, contadores, barras de progreso HUD y zonas clicables.
-  * **Audio y Utilidades:** Fuentes de audio posicional 2D, zonas de ambiente, colisiones libres, límites de cámara y marcadores (*Marker2D*).
-* **Jerarquía e Inspector en Vivo:** Árbol padre/hijo con controles de visibilidad (ojo), bloqueo (candado), buscador y conexión directa con eventos y mecanismos.
+## 🚧 En Estado de Implementación: Fase 13
 
----
+Actualmente comenzamos el desarrollo activo de la **Fase 13 (Inventario, Crafteo, Cultivos, Economía y Tiempo)** rumbo a la `v1.0-2D-Master`:
 
-### 🖱️ 3. Eventos Avanzados e Interacción Directa
-* **Activación por Clic, Toque y Puntero:** Interactúa con elementos del mundo haciendo clic o tocando directamente en pantalla (ideal para recolección, minería, botones en el escenario y apuntado con cursor).
-* **Control de Flujo Profesional:** Ramas anidadas, bucles, etiquetas, saltos, comentarios, copiar/pegar/buscar comandos, seguidores del grupo y control avanzado de cámara y scroll.
-
----
-
-### 🗺️ 4. Mapas y Físicas Multi-Género (2D)
-* **Más allá de la vista cenital:** Soporte nativo para crear tanto aventuras cenitales (*top-down*) como **juegos de vista lateral, plataformas y exploración interconectada (*metroidvania*)**, con gravedad, salto, doble salto, salto en pared, *coyote time* y transiciones entre salas.
-* **Herramientas de Mapeo:** Autotiles A1–A4 completos, regiones, capas avanzadas de tiles/eventos, duplicado y exportación de mapas.
-
----
-
-### 🖥️ 5. Espacio de Trabajo Modular y Modo Zen
-* **Paneles Móviles y Personalizables:** Mueve, redimensiona, oculta o desacopla en ventanas flotantes la `Paleta de Tiles`, el `Árbol de Mapas`, el `Panel de Nodos` y el `Inspector`, con perfiles guardables (*Clásico*, *Escena / Nodos*, *Personalizado*).
-* **Modo Zen:** Oculta con un clic o atajo toda la interfaz secundaria y deja el lienzo ocupando prácticamente el 100 % de la pantalla junto a una barra compacta de herramientas de pintura y capas para mapear sin distracciones.
-
----
-
-### 🔄 6. Auto-Actualizador (GitHub) y Panel de Novedades
-* **Botón `Actualizar`:** Comprueba automáticamente nuevas versiones y betas en **GitHub**, descarga el paquete con barra de progreso y aplica la actualización conservando intactos tus proyectos y configuraciones.
-* **Panel de Novedades:** Centro de información dentro del propio motor (visible en el Administrador de Proyectos y en `Ayuda > Novedades`) con las notas de la beta actual, adelantos y avisos importantes.
+- **⏰ Tiempo, Calendario y Clima Dinámico:** Reloj configurable, ciclo de día y noche por mapa, calendario, estaciones del año y clima dinámico (`Despejado`, `Lluvia`, `Tormenta`, `Nieve`, `Niebla`) con comandos y condiciones de evento.
+- **🎒 Inventario Avanzado y Economía:** Gestión por peso/ranuras, monedas múltiples, bancos/cofres de almacenamiento y editor visual de tiendas con stock y precios dinámicos.
+- **⚒️ Crafteo y Recetas:** Sistema de fabricación por recetas, calidades de resultado y estaciones de trabajo.
+- **🌱 Terreno y Agricultura:** Arado, siembra por estación, riego, crecimiento día a día, herramientas con energía/resistencia y recolección directa.
 
 ---
 
