@@ -176,66 +176,66 @@ El desarrollo avanza en **50 fases** divididas en dos grandes eras: la **Era 2D 
 ### 🌌 Era Post-1.0: Expansión Visual 2.5D y Evolución (Fases 21–50)
 
 <details>
-<summary><b>📂 Ver Arco 3: Motor visual, Post-proceso, FSR y Diorama 2.5D (Fases 21–35)</b></summary>
+<summary><b>📂 Ver Arco 3: Motor visual avanzado, IA y Diorama 2.5D (Fases 21–35)</b></summary>
 <br>
 
 | # | Fase | Qué trae |
 | :---: | :--- | :--- |
-| **21** | Render base | Orden por Y y capas de profundidad · sombras de tiles · luces 2D puntuales · mapas de normales · máscaras de luz. |
-| **22** | Partículas I | Editor visual WYSIWYG · curvas y gradientes · presets (fuego, chispas, humo, magia) · vista previa en vivo. |
-| **23** | Partículas II | Comando "Mostrar partículas" · partículas en combate · colisión con tiles · estelas y sub-emisores. |
-| **24** | 🚀 **Péndulo Update** | Biblioteca de efectos · lluvia, nieve y niebla · hechizos con partículas y luz · shaders listos · editor unificado. |
-| **25** | Post-proceso | Bloom · viñeta · aberración cromática · grano y pixelado · LUTs de color · pila de efectos por mapa (candidata a adelantarse a 1.0). |
-| **26** | Cámara 2.5D | Perspectiva inclinada · rotación en pasos de 90° · sprites billboard · zoom y seguimiento suave. |
-| **27** | Mapas 2.5D | Tiles con altura · escaleras y desniveles · techos ocultables · objetos 3D low poly (`glTF`) · parallax. |
-| **28** | Luz y sombras | Sombras proyectadas · luces dinámicas y emisivos · reflejos en agua · luz coherente día/noche · lightmaps. |
-| **29** | Profundidad de campo | DoF y tilt-shift · bokeh · enfoque por eventos · cámara cinematográfica · desenfoque en diálogos. |
-| **30** | 🚀 **Diorama Update** | Estilo propio **Diorama 2.5D** (pixel art sobre escenarios 3D) · plantilla, presets y mapa demo. |
-| **31** | HDR | Pipeline HDR · tonemapping (ACES, Filmic) · exposición automática · calibración en juego. |
-| **32** | FSR | Escalado abierto FSR · resolución interna, calidad y nitidez ajustables (candidata a adelantarse a 1.0). |
-| **33** | DLSS y XeSS | Integración NVIDIA DLSS e Intel XeSS con detección de hardware y ajustes en menú. |
-| **34** | Rendimiento | Perfilador · culling y batching · atlas de texturas · presets Bajo/Medio/Alto · límite de FPS y VSync. |
-| **35** | 🚀 **Cristal de Cuarzo Update** | Panel único de calidad gráfica · benchmark automático · modo foto · captura/grabación · paquete final de shaders. |
+| **21** | Iluminación 2D avanzada | Sombras dinámicas proyectadas por tiles y sprites · mapas de normales 2D · máscaras de luz · materiales emisivos. |
+| **22** | Partículas con física | Colisión real con tiles y plataformas · sub-emisores · estelas · campos de viento/fuerza · presets y vista previa en vivo. |
+| **23** | Editor Visual de Shaders | Grafo de nodos sin código para materiales reactivos · agua con distorsión, disolución, contornos y shaders por entidad o mapa. |
+| **24** | 🚀 **Péndulo Update** | Atmósfera física avanzada · niebla volumétrica, rayos de sol (*god rays*), reflejos dinámicos en agua y biblioteca de VFX/shaders listos. |
+| **25** | Animación 2D esquelética | Huesos e IK en 2D · deformación de mallas · mezcla de animaciones · *hitboxes* ligadas a huesos para jefes y personajes HD. |
+| **26** | Cámara y escena 2.5D | Perspectiva inclinada · rotación libre o en pasos de 90° · sprites *billboard* con profundidad real · seguimiento suave. |
+| **27** | Mapas 2.5D | Tiles con altura y extrusión · escaleras y desniveles reales · techos ocultables al entrar · importación de modelos 3D low poly (`glTF`). |
+| **28** | Luz y sombras 2.5D | Sombras proyectadas reales · *lightmaps* horneados · iluminación global ligera · reflejos planares en agua coherentes con día/noche. |
+| **29** | Óptica cinematográfica | Profundidad de campo (DoF) y *tilt-shift* real · bokeh · enfoque automático por eventos · desenfoque dinámico en diálogos. |
+| **30** | 🚀 **Diorama Update** | Estilo propio **Diorama 2.5D** (pixel art sobre escenarios 3D) · plantillas, presets de cámara/luz y mapa demo jugable. |
+| **31** | Escalado moderno | Integración de FSR, Intel XeSS y NVIDIA DLSS con detección de hardware · resolución dinámica y nitidez *pixel-perfect*. |
+| **32** | Físicas 2D/2.5D extendidas | Cuerpos rígidos avanzados · cuerdas, cadenas y resortes · terrenos/tiles destructibles · fluidos interactivos. |
+| **33** | IA visual de enemigos y jefes | Árboles de comportamiento y máquinas de estados sin código · *pathfinding* con saltos/plataformas · patrones de fases para jefes. |
+| **34** | Perfilador y rendimiento | Perfilador en vivo (CPU/GPU/VRAM) · *culling* y *batching* automático · atlas de texturas · presets Bajo/Medio/Alto y límite de FPS/VSync. |
+| **35** | 🚀 **Cristal de Cuarzo Update** | Panel único de calidad gráfica · benchmark automático · modo foto con cámara libre · captura y grabación integrada. |
 
 </details>
 
 <details>
-<summary><b>📂 Ver Arco 4: Interfaz y editor (Fases 36–42)</b></summary>
+<summary><b>📂 Ver Arco 4: Sistemas narrativos, Mundos dinámicos y UX Pro (Fases 36–42)</b></summary>
 <br>
 
 | # | Fase | Qué trae |
 | :---: | :--- | :--- |
-| **36** | HUD I | Editor WYSIWYG · barras de HP/MP · ventanas con anclas · rejillas y vista previa multiresolución. |
-| **37** | HUD II | Skins 9-patch · fuentes bitmap · animaciones de UI · cursores, sonidos y estados de botón. |
-| **38** | HUD III | Plantillas de título, menú, tienda y batalla · widgets reutilizables · enlaces de datos · modales. |
-| **39** | Personalización | 8 colores de acento · temas Retro Pixelart, Dark OLED y Classic JRPG Blue. |
-| **40** | Identidad reorganizada | Iconos SVG y tipografía propios · paneles acoplables · búsqueda global · español e inglés. |
-| **41** | Accesibilidad y aprendizaje | Tamaño de fuente y modos daltonismo · remapeo · tutorial interactivo · documentación integrada. |
-| **42** | 🚀 **Relojería Update** | Limpieza visual casi total del origen Godot · tema final · modo ventana pequeña · revisión general. |
+| **36** | Generación procedural | Editor visual de salas y biomas aleatorios · semillas reproducibles · reglas de conexión para *roguelikes* y mazmorras dinámicas. |
+| **37** | Misiones y facciones | Editor de cadenas de misiones con ramas · diario automático · sistema de reputación entre facciones con consecuencias en el mundo. |
+| **38** | Diálogos ramificados Pro | Editor de conversaciones por nodos · expresiones dinámicas · variables incrustadas · historial y soporte para doblaje/voces. |
+| **39** | UI reactiva y Data-Binding | Evolución del editor WYSIWYG: enlaces directos a cualquier dato del motor · skins *9-patch*, animaciones de transición y widgets reutilizables. |
+| **40** | Espacio de trabajo y Modo Zen | Paneles acoplables y ventanas flotantes · perfiles de layout guardables · búsqueda global instantánea · Modo Zen de mapeo. |
+| **41** | Accesibilidad y localización | Modos de daltonismo y escalado de fuentes · remapeo completo de controles · gestor de idiomas (CSV/JSON) con cambio en vivo. |
+| **42** | 🚀 **Relojería Update** | Editor bilingüe (ES/EN) · tutorial interactivo y documentación integrada · modo ventana compacta · pulido integral de UX. |
 
 </details>
 
 <details>
-<summary><b>📂 Ver Arco 5: Audio, código y cine (Fases 43–45)</b></summary>
+<summary><b>📂 Ver Arco 5: Audio adaptativo, Modding y Cine (Fases 43–45)</b></summary>
 <br>
 
 | # | Fase | Qué trae |
 | :---: | :--- | :--- |
-| **43** | Audio | Editor de BGM, BGS, ME y SE · bucles con crossfade · buses · sonido posicional, reverb y ducking. |
-| **44** | Código y datos | Pestaña Code con API estable · hooks y plugins · importar/exportar JSON y CSV · localización. |
-| **45** | 🚀 **Telón Update** | Editor de cinemáticas con línea de tiempo (cámara, diálogo, partículas, audio) y exportación a vídeo. |
+| **43** | Audio profesional | Música adaptativa por capas (exploración/combate) · bucles con *crossfade* · buses · sonido posicional 2D/2.5D · *reverb* y *ducking*. |
+| **44** | API estable, Plugins y Modding | Pestaña Code con API congelable · plugins para el editor · soporte nativo de paquetes de mods (`.cge_mod`) para los juegos creados. |
+| **45** | 🚀 **Telón Update** | Editor de cinemáticas con línea de tiempo multipista (cámara, animaciones, diálogo, partículas, audio) y exportación a vídeo. |
 
 </details>
 
 <details>
-<summary><b>📂 Ver Arco 6: Plataformas (Fases 46–48)</b></summary>
+<summary><b>📂 Ver Arco 6: Multijugador y Ecosistema de Plataformas (Fases 46–48)</b></summary>
 <br>
 
 | # | Fase | Qué trae |
 | :---: | :--- | :--- |
-| **46** | Exportación PC | Windows y Linux en 1–2 clics · instalador · compresión de assets · licencias incluidas. |
-| **47** | Android | SDK y keystore automáticos · controles táctiles · APK y AAB · pruebas en dispositivo. |
-| **48** | Web, macOS e integraciones | Build Web y macOS · paquete base para consolas · Steam e itch.io · guardado en la nube. |
+| **46** | Multijugador local y red | Cooperativo local y pantalla dividida · sincronización de entidades y eventos en red · lobbies y chat opcional. |
+| **47** | Expansión de plataformas | Exportación nativa para Linux, macOS y Web (HTML5) · empaquetado AAB y firma automática para Google Play. |
+| **48** | Tiendas y consolas | Integración con Steam (logros, Workshop, guardado en la nube) e itch.io · paquete base de preparación para consolas. |
 
 </details>
 
@@ -245,8 +245,8 @@ El desarrollo avanza en **50 fases** divididas en dos grandes eras: la **Era 2D 
 
 | # | Fase | Qué trae |
 | :---: | :--- | :--- |
-| **49** | Calidad y beta | Pruebas automáticas · informe de regresión · manual completo · sistema de reportes. |
-| **50** | 🏆 **Maestro Relojero 2.0 Update** | API congelada · documentación final · proyecto de ejemplo completo · lanzamiento oficial de la era completa. |
+| **49** | Calidad y beta pública | Suite de pruebas automáticas de regresión · manual técnico completo · sistema de reportes de fallos. |
+| **50** | 🏆 **Maestro Relojero 2.0 Update** | API final congelada · proyecto *showcase* multi-género 2D/2.5D · lanzamiento oficial de la era completa. |
 
 </details>
 
