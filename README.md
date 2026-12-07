@@ -143,8 +143,8 @@ El desarrollo avanza en **50 fases** divididas en dos grandes eras: la **Era 2D 
 
 | Arco | Fases | Enfoque | Estado |
 | :--- | :---: | :--- | :---: |
-| **Arco 1** | 1 – 11 | Núcleo del motor, ARPG, Menús WYSIWYG, Magia y Exportación | 🔧 En curso (`9B`) |
-| **Arco 2** | 12 – 20 | 🏆 **`v1.0-2D-Master`** — Cúspide del motor 2D, fase `Plugins?`, Clima y Ciclo día/noche | ⏳ Planeado |
+| **Arco 1** | 1 – 11 | Núcleo del motor, ARPG, Menús WYSIWYG, Magia y Exportación | ✅ Hecha (`11/11`) |
+| **Arco 2** | 12 – 20 | 🏆 **`v1.0-2D-Master`** — Cúspide del motor 2D, fase `Plugins?`, Clima y Ciclo día/noche | 🔧 En curso 1/9 |
 | **Arco 3** | 21 – 35 | *Post-1.0:* Motor visual avanzado (Iluminación, Partículas, Post-proceso, Diorama 2.5D, HDR, FSR/DLSS) | ⏳ Planeado |
 | **Arco 4** | 36 – 42 | *Post-1.0:* Interfaz avanzada, personalización del editor y limpieza visual total | ⏳ Planeado |
 | **Arco 5** | 43 – 45 | *Post-1.0:* Audio avanzado, API de código estable y editor de cinemáticas | ⏳ Planeado |
