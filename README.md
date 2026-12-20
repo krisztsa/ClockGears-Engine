@@ -29,11 +29,11 @@
 
 Aunque nació con bases sólidas para RPG y Action RPG, **ClockGears Engine** permite abarcar desde aventuras cenitales, *roguelikes*, simuladores de vida/granja y mundos vivos con rutinas de NPCs, hasta plataformas, *metroidvanias*, cacería de jefes complejos o escenarios híbridos **Diorama 2.5D** con modelos de **Blockbench / Blender** y sprites pixel-art —todo integrado en un único programa para **Windows y Android**.
 
-- **Estado actual (`Beta 0.6.5` — Fase 14 Completa):** Completamente funcional para crear, probar (`F5`) y exportar juegos de principio a fin en Windows (`.exe`) y Android (`.apk`) con su formato nativo (`.cge` / `.cgs`), editor de mecanismos (`.cge_mec`), eventos avanzados, sistemas de economía/tiempo/clima, simulación de vida de NPCs, flora/fauna autónoma y su propio editor móvil (`CGE Android`).
+- **Estado actual (`Beta 0.6.8` — Fases 1–14 + Expansión 2D, Herramientas y Paper-Doll Studio 2.0):** Completamente funcional para crear, probar (`F5`) y exportar juegos de principio a fin en Windows (`.exe`) y Android (`.apk`) con su formato nativo (`.cge` / `.cgs`), editor de mecanismos (`.cge_mec`), eventos avanzados, sistemas de economía/tiempo/clima, simulación de vida de NPCs, flora/fauna autónoma, atmósfera 2D avanzada, sistema modular de Herramientas/Artefactos, `Paper-Doll Studio 2.0` y su propio editor móvil (`CGE Android`).
 
 ---
 
-## ✅ Ya Disponible en `Beta 0.6.5` (Fases 1–14 Completas)
+## ✅ Ya Disponible en `Beta 0.6.8`
 
 ### ⚙️ 1. Sistema de Mecanismos (`.cge_mec`) y Eventos Avanzados (Fase 12)
 - **Mecanismos Reutilizables:** Editor visual dedicado para crear entidades multi-tile complejas (calderas, trampas, cofres animados, estructuras interactivas o jefes) con piezas anidadas, clips de animación propios, variables locales, Estados, Disparadores y hoja lógica de 2 columnas (`SI` | `HACER`).
@@ -41,12 +41,22 @@ Aunque nació con bases sólidas para RPG y Action RPG, **ClockGears Engine** pe
 
 ### 🎒 2. Economía, Crafteo, Agricultura y Tiempo Dinámico (Fase 13)
 - **Economía e Inventario:** Tiendas con stock y precios dinámicos, monedas múltiples, bancos/cofres, inventario por peso/volumen/ranuras y sistema de recetas con estaciones de trabajo y calidades de resultado.
-- **Agricultura y Clima:** Arado, siembra por estación, riego, fases de crecimiento, reloj interno configurable, ciclo día/noche, calendario y clima dinámico (`Despejado`, `Lluvia`, `Tormenta`, `Nieve`, `Niebla`).
+- **Agricultura y Clima:** Arado, siembra por estación, riego, fases de crecimiento, reloj interno configurable, ciclo día/noche, calendario y clima dinámico (`Despejado`, `Lluvia`, `Tormenta`, `Nieve`, `Niebla`, `Bruma baja`, `Brisa/Tormenta de arena`).
 
 ### 🌍 3. Mundo Vivo, Red de Vida NPC y Enciclopedias (Fase 14)
 - **Vida NPC y Bucle Temporal:** Editor dedicado de `NPCs` con múltiples apariencias (*outfits*), trazador visual de rutas multi-mapa sobre el lienzo, jerarquía semántica de rutinas con interrupciones en tiempo real, simulación *off-screen*, *Smart Objects* (sillas, camas, fogatas, mostradores), afinidad/vínculos y sistema de **bucles temporales de varios días**.
 - **Ecosistema Dinámico:** Estaciones del año (`Primavera`, `Verano`, `Otoño`, `Invierno`) con cambio automático de tileset sin duplicar mapas, festividades locales, flora regenerativa sincronizada con el reloj/clima y fauna autónoma con etiquetas biológicas e IA de patrulla, pastoreo, caza y huida.
 - **Seguimiento y Forja de Interfaces:** Gestor de misiones con rastreador HUD, diario de viaje, bestiario progresivo con siluetas (`???`), enciclopedia y pantallas editables en la Forja WYSIWYG con renderizado 1:1 en `F5`.
+
+### 🌫️ 4. Atmósfera 2D, Pestaña `P.E` y `Tilesets` Pro (`Beta 0.6.8`)
+- **Efectos y Partículas (`Base de Datos`):** Nueva categoría unificada con **Animaciones**, **Partículas** (*Luciérnagas, Motas de polvo, Hojas, Pétalos, Cenizas, Chispas*), **Luces y Formas** (*Circular, Cónica/Foco, Ventana, Antorcha*), **Atmósfera y Nubes** (shader continuo sin costuras, sombras de nubes, rayos solares y degradados por hora) y **Post-Procesado ligero 2D** (viñeta, linterna, grano sutil y transiciones por evento).
+- **Mapeo de Precisión (`P.E` + Sombra 1:1 + ColorPicker CGE):** Pestaña dedicada `P.E` con `Inspector de P.E` en capa totalmente aislada de los tiles (jamás borra el suelo), pincel de sombra 1:1 de `2` a `32 px` en micro-celdas `2×2 px` y selector de color global con estética ClockGears en todo el motor.
+- **Tilesets Avanzados:** Configurador de **Autotile Manual** con vista previa `5×5`, **Reflejos en Agua (`Refl`)** recortados en tiempo real en `F5` (con soporte *Solo visible en reflejo*) y **Editor Vectorial** de colisiones y reflejos con hasta 4 formas por tile (7 figuras geométricas y polígono libre).
+
+### 🧰 5. Herramientas/Artefactos, `TilePicker` Multi-Tamaño y `Paper-Doll Studio 2.0` (`Beta 0.6.8`)
+- **Herramientas, Artefactos, Emblemas y `Tool Tags`:** Sistema sin código disponible en **2D Clásico** y **ARPG** con roles (*Activa, Alternable, Pasiva*), economías y cargas recargables, Emblemas/Portadores con ranuras opcionales por color, etiquetas semánticas editables (`Tool Tags`) y **10 módulos apilables** (*Gancho/Switch Hook, Cono de Viento/Imán, Proyectil Avanzado, Vehículo/Travesía con estacionamiento, Percepción/Luz/Sonar, Instrumento de Melodía y Radio de Frecuencias, Cámara Fotográfica, Lupa/Escáner, Modificadores Reactivos* e *Invocar Mecanismo*).
+- **`TilePicker` Global Multi-Tamaño y `Paper-Doll Studio 2.0`:** Selector de sprites libre (`W×H` independiente, memoria por hoja y arrastre multi-celda), motor de escalado **`Píxel limpio`** que conserva contornos de `1 px` y paleta sin borrosidad ni *mixels*, y `Paper-Doll Studio` interactivo sobre los **actores reales en sus 4 direcciones**, con redimensionado en lienzo y **Timeline de Frames (*bobbing*)**.
+- **Forja de UI, Foco Blindado e Integración Total:** Pantalla editable `Menú de Herramientas`, widgets HUD de **Ranuras Rápidas (`1–4`)**, **Rueda Radial en vivo (`Tab`)** y **Marco de Emblema**, overlays de Cámara/Radio/Melodía, **Gestor Central de Foco** para teclado/mando en todos los menús, y conexión completa con **Eventos** (comandos, condiciones, visibilidad por percepción/foto/reflejo y trigger por `Tool Tag`), **NPCs**, **Mecanismos**, **Crafteo** y **Tiendas**.
 
 ---
 
@@ -65,7 +75,7 @@ Ante todo, **ClockGears Engine es una herramienta hecha por y para mí (Kris'ZtS
 
 Quien haya intentado crear un RPG o ARPG en pixel art sin programar un motor desde cero conoce de sobra el muro con el que siempre se choca. Durante años, el estándar del mercado ha obligado a los creadores a elegir entre dos extremos frustrantes: o pasar meses escribiendo código para mover un personaje por una pantalla, o conformarse con herramientas tradicionales atrapadas en el pasado que ejecutan tus juegos dentro de un navegador web disfrazado que devora memoria RAM y se ahoga con efectos modernos. **ClockGears Engine rompe de raíz con esa arquitectura:** al estar construido de forma **nativa en C++** sobre OpenGL 3 y Vulkan, el rendimiento deja de ser un obstáculo; tus proyectos corren ligeros, rápidos y fluidos incluso en gráficas integradas modestas.
 
-Además, elimina el **infierno de los complementos externos**: combate por turnos y Action RPG en tiempo real conviviendo en el mismo proyecto, rejillas elegibles de `16`, `32` y `48 px` con colocación libre fuera de casilla, editor visual WYSIWYG de interfaces, redes de vida de NPCs, ecosistemas dinámicos y escenarios **Diorama 2.5D** compatibles con **Blockbench**, todo integrado de fábrica sin escribir código ni depender de parches de terceros.
+Además, elimina el **infierno de los complementos externos**: combate por turnos y Action RPG en tiempo real conviviendo en el mismo proyecto, rejillas elegibles de `16`, `32` y `48 px` con colocación libre fuera de casilla, editor visual WYSIWYG de interfaces, redes de vida de NPCs, ecosistemas dinámicos, herramientas modulares con `Paper-Doll Studio` y escenarios **Diorama 2.5D** compatibles con **Blockbench**, todo integrado de fábrica sin escribir código ni depender de parches de terceros.
 
 ### 🏆 La meta: `v1.0-Master`
 
