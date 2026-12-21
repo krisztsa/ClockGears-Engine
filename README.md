@@ -83,6 +83,19 @@ La **versión 1.0** de ClockGears Engine no espera al final de la hoja de ruta: 
 
 Con el adelanto del modo **Diorama 2.5D** y el **Post-Procesado** a la Fase 15 (manteniendo el modo **2D Clásico** blindado e intacto para quienes prefieren el pixel art plano tradicional), el cierre del Arco 2 consolidará una herramienta autosuficiente y lista para producción comercial en ambos estilos antes de pasar a las expansiones avanzadas de la Era Post-1.0.
 
+Todo el motor se probó en mi Laptop personal con la que testeo y lo compilo directamente:
+
+CPU: Intel i7-1165g7
+RAM: 16gb
+GPU: Iris Xe 96Eu
+Espacio requerido: 200mb
+
+Tanto el motor como los juegos funcionan estables a 60FPS sin caídas consumiendo 0.5% a 1.0% de CPU y <300MB de RAM. 
+
+Los juegos dependen de su complejidad pero logran 60FPS estables cargando mas dd 40 NPC complejos en el mismo mapa con aproximadamente 25 Mecanismos al mismo tiempo y 60 eventos en un mapa de 300x300. 
+(esas métricas solo fueron para probar cuanto puede soportar mi integrada, aún con todo se mantuvo muy por debajo de los 300mb de RAM, consumiendo lo mínimo de CPU y a 60FPS (16.67MS) extremadamente estables.
+
+
 ---
 
 ## 📥 Descarga
